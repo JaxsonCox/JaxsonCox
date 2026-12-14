@@ -6,7 +6,7 @@
 
 # Hi there, I'm Jaxson Cox
 
-**Your Name**
+**Jaxson Cox**
 
 *ITSA Student*
 
