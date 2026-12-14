@@ -4,7 +4,7 @@
 
 <img src="https://github.com/JaxsonCox.png" width="150" style="border-radius:50%;border:4px solid #0969da"/>
 
-# Hi there, I'm Your Name
+# Hi there, I'm Jaxson Cox
 
 **Your Name**
 
